@@ -57,7 +57,7 @@ while True:
             base= float(input("Enter the base of triangle:"))
             area = 0.5*height*base
             print("Area of triangle is---",area)
-            repeat = input("Do you want to try again with rectangle? (yes/no)")
+            repeat = input("Do you want to try again with triangle? (yes/no)")
             if repeat == "no" or repeat == "No":
                 break
     repeat1 = input("do you want to repeat the menu again? (yes/no)")
